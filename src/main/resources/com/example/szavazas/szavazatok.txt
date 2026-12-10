@@ -1,0 +1,191 @@
+Ágh Péter;FIDESZ;7;nem
+Dr. Apáti István;Mi Hazánk;1;nem
+Dr. Árvay Nikolett;TISZA;59;nem
+Bakos Csaba Attila;TISZA;60;nem
+Balajti István;TISZA;61;nem
+Dr. Balatincz Péter;TISZA;62;igen
+Balla György;FIDESZ;8;igen
+Balla Mihály;FIDESZ;9;igen
+Balogh Mihály;TISZA;63;igen
+Bárkányi Bence;TISZA;64;igen
+Dr. Barna-Szabó Tímea;TISZA;65;igen
+Bencsik János;FIDESZ;10;igen
+Benke József;TISZA;66;nem
+Berki Ákos;TISZA;67;igen
+Bicskei László;TISZA;68;nem
+Dr. Bihari Zoltán;TISZA;69;igen
+Dr. Bilisics Zita;TISZA;70;nem
+Boda Nikoletta;TISZA;71;nem
+Bódis Kriszta;TISZA;72;nem
+Dr. Bódis Péter;TISZA;73;nem
+Bodóczi István;TISZA;74;nem
+Dr. Bóka János;FIDESZ;11;nem
+Dr. Bóka Zsolt;TISZA;75;igen
+Borics Mihály;TISZA;76;nem
+Borsós Gabriella;TISZA;77;igen
+Dr. Bögi Viktória;TISZA;78;nem
+Dr. Bugya László;TISZA;79;igen
+Bujdosó Andrea Anna;TISZA;80;igen
+Czakó Czirbus Pál;TISZA;81;igen
+Dr. Czipa András;TISZA;82;nem
+Czirbus Gábor;FIDESZ;12;nem
+Csák László;TISZA;83;igen
+Császár Martin;TISZA;84;igen
+Csatári Ernő;TISZA;85;igen
+Cseh Tamás;TISZA;86;igen
+Csézy Erzsébet;TISZA;87;igen
+Dr. Csibi Krisztina;FIDESZ;13;igen
+Csiszár Béla;TISZA;88;nem
+Csontos Bence;TISZA;89;igen
+Csőszi Attila;TISZA;90;nem
+Dr. Csuzda Gábor;FIDESZ;14;igen
+Dr. Dicső Viktória;TISZA;91;nem
+Diószegi Judit;TISZA;92;nem
+Dócs Dávid;Mi Hazánk;2;igen
+Dúró Dóra;Mi Hazánk;3;igen
+Dr. Farkas Csongor;TISZA;93;nem
+Ferenczi Gábor;TISZA;94;nem
+F. Kovács Sándor;FIDESZ;15;igen
+Forsthoffer Ágnes;TISZA;95;igen
+Gajda Attila;TISZA;96;nem
+Gajdos László;TISZA;97;nem
+Dr. Gáspár Levente;TISZA;98;igen
+Gombár Dávid;TISZA;99;igen
+Göröghné Bocskai Éva;TISZA;100;igen
+Gulyás Gergely;FIDESZ;16;nem
+Dr. Gurzó Mária;TISZA;101;nem
+Gyopáros Alpár;FIDESZ;17;nem
+Gyömbér Dávid;TISZA;102;igen
+Gyöngyösi István;TISZA;103;nem
+Gyuk Zsolt;TISZA;104;igen
+Hajdu Márton;TISZA;105;nem
+Dr. Hallerné Dr. Nagy Anikó;TISZA;106;nem
+Halmai Ferenc;TISZA;107;nem
+Dr. Hankó Balázs;FIDESZ;18;nem
+Dr. Hantosi István;TISZA;108;igen
+Hatala-Orosz Csaba;TISZA;109;nem
+Havasi Balázs;TISZA;110;igen
+Dr. Hegedűs Barbara;FIDESZ;19;nem
+Dr. Hegedűs Zsolt Csaba;TISZA;111;igen
+Héjj Dávid;FIDESZ;20;igen
+Hende Máté;TISZA;112;igen
+Hidvéghi Balázs;FIDESZ;21;igen
+Hortay Olivér;FIDESZ;22;igen
+Horváth László;FIDESZ;23;nem
+Horváth Nándor Zsolt;TISZA;113;igen
+Dr. Jakab Zsuzsanna;TISZA;114;igen
+Járosi Péter;TISZA;115;nem
+Jelencsik József;TISZA;116;igen
+Jójárt Erika;TISZA;117;nem
+Judák Zsolt;TISZA;118;nem
+Dr. Juhász Áron;TISZA;119;igen
+Juhász Roland Csongor;TISZA;120;igen
+Kalázdi-Kerekes Kinga;TISZA;121;nem
+Kapitány István;TISZA;122;igen
+Kaprinyák Tibor;TISZA;123;nem
+Kapronczai Balázs;TISZA;124;nem
+Kardosné Gyurkó Kata;FIDESZ;24;igen
+Kármán András;TISZA;125;nem
+Karsai-Juhász Katalin;TISZA;126;nem
+Dr. Kátai-Németh Vilmos;TISZA;127;nem
+Dr. Kincse Csongor;TISZA;128;nem
+Kiss János;TISZA;129;nem
+Dr. Kiss Máté Zsolt;TISZA;130;igen
+Kocsis Máté;FIDESZ;25;igen
+Dr. Koncz Áron;TISZA;131;nem
+Dr. Koncz Zsófia;FIDESZ;26;igen
+Dr. Kovács Áron;TISZA;132;nem
+Dr. Kovács Gyula;TISZA;133;igen
+Kovács Petra Judit;TISZA;134;nem
+Kovács Sándor;FIDESZ;27;nem
+Kőszegi Krisztián;TISZA;135;nem
+Kulcsár Krisztián;TISZA;136;nem
+László Endre Márton;TISZA;137;igen
+Lontay László;TISZA;138;igen
+Lovkó Csaba;TISZA;139;igen
+Dr. Lőrincz Viktória;TISZA;140;igen
+Lukács Gábor;TISZA;141;igen
+Magyar Péter;TISZA;142;igen
+Melléthei-Barna Márton;TISZA;143;igen
+Dr. Miskolczi Orsolya;TISZA;144;nem
+Molnár János;TISZA;145;nem
+Molnárné Dr. Lezsák Anna;FIDESZ;28;igen
+Molnár Zoltán;TISZA;146;igen
+Muhari Gergely;TISZA;147;igen
+Müller Anna;TISZA;148;nem
+Nagy Bálint;FIDESZ;29;igen
+Nagy Ervin;TISZA;149;nem
+Dr. Nagy Márta;TISZA;150;igen
+Néher András;TISZA;151;igen
+Németh Balázs Lajos;FIDESZ;30;igen
+Dr. Németh Csilla;TISZA;152;igen
+Németh Zsolt;FIDESZ;31;nem
+Novák Előd;Mi Hazánk;4;nem
+Dr. Orbán Anita;TISZA;153;nem
+Palóc André;FIDESZ;32;nem
+Dr. Panyi Miklós;FIDESZ;33;nem
+Papp Zsolt;FIDESZ;34;igen
+Pásztor Anett;TISZA;154;nem
+Perticsné Kácsor Andrea;TISZA;155;nem
+Pócs János;FIDESZ;35;igen
+Polgár György;TISZA;156;nem
+Porcher Áron;TISZA;157;igen
+Dr. Porpáczy Krisztina;TISZA;158;igen
+Pósfai Gábor;TISZA;159;igen
+Radics Béla;FIDESZ;36;igen
+Radnai Márk;TISZA;160;nem
+Ráki Zsolt;TISZA;161;igen
+Dr. Rák Richárd;TISZA;162;nem
+Rápli Róbert;TISZA;163;igen
+Rost Andrea;TISZA;164;nem
+Rózsahegyi Áron;TISZA;165;nem
+Dr. Ruszin-Szendi Romulusz;TISZA;166;nem
+Dr. Ruzsa Diána;TISZA;167;nem
+Dr. Sárosi József;TISZA;168;igen
+Dr. Sasi-Nagy Edit;TISZA;169;igen
+Schummer Orsolya;TISZA;170;igen
+Dr. Simon Krisztián Márk;TISZA;171;igen
+Dr. Simon Zsuzsánna;TISZA;172;nem
+Dr. Sopov Ildikó Éva;TISZA;173;nem
+Sóti Anikó Zsuzsanna;TISZA;174;nem
+Strompová Viktória;TISZA;175;igen
+Dr. Stumpf Péter;TISZA;176;nem
+Szabadi István;Mi Hazánk;5;igen
+Dr. Szabó Alexandra;TISZA;177;nem
+Szabó Tibor;TISZA;178;igen
+Szafkó Zoltán Péter;TISZA;179;nem
+Szakács Péter Lajos;TISZA;180;igen
+Szalai Piroska;FIDESZ;37;igen
+Szekeres Pál;FIDESZ;38;nem
+Szentkirályi Alexandra;FIDESZ;39;nem
+Dr. Szijjártó Gábor;TISZA;181;nem
+Szimon Renáta;TISZA;182;nem
+Szűcs Dóra;TISZA;183;nem
+Szűcs Gábor;FIDESZ;40;nem
+Dr. Takács Árpád;FIDESZ;41;igen
+Takács Péter;FIDESZ;42;igen
+Tanács Zoltán;TISZA;184;nem
+Tárkányi Zsolt;TISZA;185;igen
+Tarr Zoltán;TISZA;186;nem
+Dr. Tilki Attila;FIDESZ;43;nem
+Tompa Enikő;TISZA;187;nem
+Toroczkai László;Mi Hazánk;6;igen
+Tóthmajor Balázs;TISZA;188;igen
+Tóth Norbert;TISZA;189;igen
+Tóth Tamás;TISZA;190;igen
+Trentin Balázs;TISZA;191;igen
+Trompler Ildikó;TISZA;192;nem
+Tuzson Bence;FIDESZ;44;nem
+Ujvári Szilvia;TISZA;193;nem
+Varga Balázs;TISZA;194;nem
+Varga Gábor;FIDESZ;45;nem
+Varga Lőrinc Mihály;TISZA;195;nem
+Velkey György László;TISZA;196;igen
+Veres Ádám;TISZA;197;nem
+Dr. Virágh Gabriella Mária;TISZA;198;nem
+Vitályos Eszter;FIDESZ;46;nem
+Dr. Vitányi István József;FIDESZ;47;nem
+V. Németh Zsolt;FIDESZ;48;nem
+Weigand István;TISZA;199;igen
+Witzmann Mihály;FIDESZ;49;nem
+Zsigó Róbert;FIDESZ;50;igen

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER_LEFT" spacing="20.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.szavazas.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <children>
+      <Label text="Képviselők szavazatai">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <HBox spacing="20.0">
+         <children>
+            <TextField fx:id="fileTextField" onAction="#onBetoltClicked" promptText="fájl beolvasása" HBox.hgrow="ALWAYS" />
+            <Button mnemonicParsing="false" onAction="#onBetoltClicked" text="Betöltés" />
+         </children>
+      </HBox>
+      <Label fx:id="szavazasLabel" text="x képviselő betöltve" />
+      <HBox spacing="20.0">
+         <children>
+            <Label text="Név:">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+            <TextField fx:id="keresTextField" onAction="#onKeresClicked" promptText="pl.: Kovács Anna" HBox.hgrow="ALWAYS" />
+            <Button mnemonicParsing="false" onAction="#onKeresClicked" text="Keresés" />
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT" spacing="20.0">
+         <children>
+            <Label text="Frakció:">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+            </Label>
+            <ComboBox fx:id="frkacioComboBox" prefWidth="150.0" promptText="Összes" />
+            <CheckBox mnemonicParsing="false" text="igennel szavazott" />
+         </children></HBox>
+      <HBox>
+         <children>
+            <VBox alignment="TOP_CENTER" prefHeight="100.0" prefWidth="200.0" spacing="20.0">
+               <children>
+                  <ListView fx:id="szavazasListView" onMouseClicked="#onListaClicked">
+                     <VBox.margin>
+                        <Insets right="10.0" />
+                     </VBox.margin>
+                  </ListView>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" spacing="20.0">
+               <children>
+                  <Label fx:id="nevLabel" text="Név:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font></Label>
+                  <Label fx:id="frakcioLabel" layoutX="10.0" layoutY="10.0" text="Frakció:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font></Label>
+                  <Label fx:id="ulohelyLabel" layoutX="10.0" layoutY="10.0" text="Ülőhely:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font></Label>
+                  <Label fx:id="szavazatLabel" layoutX="10.0" layoutY="10.0" text="Szavazott-e:">
+                     <font>
+                        <Font name="System Bold" size="12.0" />
+                     </font></Label>
+               </children>
+               <HBox.margin>
+                  <Insets left="10.0" />
+               </HBox.margin>
+            </VBox>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER_LEFT">
+         <children>
+            <Label text="Összes igen">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <HBox.margin>
+                  <Insets right="20.0" />
+               </HBox.margin>
+            </Label>
+            <Label alignment="CENTER" text="Összes nem">
+               <font>
+                  <Font name="System Bold" size="12.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="20.0" />
+               </HBox.margin>
+            </Label>
+         </children>
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+         <padding>
+            <Insets top="20.0" />
+         </padding>
+      </HBox>
+   </children>
+</VBox>
