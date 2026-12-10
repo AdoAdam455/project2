@@ -12,13 +12,13 @@ Dr. Barna-Szabó Tímea;TISZA;65;igen
 Bencsik János;FIDESZ;10;igen
 Benke József;TISZA;66;nem
 Berki Ákos;TISZA;67;igen
-Bicskei László;TISZA;68;nem
+Bicskei László;TISZA;68;igen
 Dr. Bihari Zoltán;TISZA;69;igen
-Dr. Bilisics Zita;TISZA;70;nem
-Boda Nikoletta;TISZA;71;nem
-Bódis Kriszta;TISZA;72;nem
-Dr. Bódis Péter;TISZA;73;nem
-Bodóczi István;TISZA;74;nem
+Dr. Bilisics Zita;TISZA;70;igen
+Boda Nikoletta;TISZA;71;igen
+Bódis Kriszta;TISZA;72;igen
+Dr. Bódis Péter;TISZA;73;igen
+Bodóczi István;TISZA;74;igen
 Dr. Bóka János;FIDESZ;11;nem
 Dr. Bóka Zsolt;TISZA;75;igen
 Borics Mihály;TISZA;76;nem

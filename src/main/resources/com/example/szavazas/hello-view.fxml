@@ -10,18 +10,17 @@
         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
     </padding>
    <children>
-      <Label text="Képviselők szavazatai">
-         <font>
-            <Font name="System Bold" size="15.0" />
-         </font>
-      </Label>
       <HBox spacing="20.0">
          <children>
-            <TextField fx:id="fileTextField" onAction="#onBetoltClicked" promptText="fájl beolvasása" HBox.hgrow="ALWAYS" />
+            <Label text="Képviselők szavazatai">
+               <font>
+                  <Font name="System Bold" size="15.0" />
+               </font>
+            </Label>
             <Button mnemonicParsing="false" onAction="#onBetoltClicked" text="Betöltés" />
          </children>
       </HBox>
-      <Label fx:id="szavazasLabel" text="x képviselő betöltve" />
+      <Label fx:id="szavazasLabel" text="x Leadott szavazat betöltve" />
       <HBox spacing="20.0">
          <children>
             <Label text="Név:">
@@ -41,13 +40,13 @@
                </font>
             </Label>
             <ComboBox fx:id="frkacioComboBox" prefWidth="150.0" promptText="Összes" />
-            <CheckBox mnemonicParsing="false" text="igennel szavazott" />
+            <CheckBox fx:id="igenCheckBox" mnemonicParsing="false" text="igennel szavazott" />
          </children></HBox>
       <HBox>
          <children>
-            <VBox alignment="TOP_CENTER" prefHeight="100.0" prefWidth="200.0" spacing="20.0">
+            <VBox alignment="TOP_CENTER" prefHeight="100.0" prefWidth="300.0" spacing="20.0">
                <children>
-                  <ListView fx:id="szavazasListView" onMouseClicked="#onListaClicked">
+                  <ListView fx:id="szavazasListView" onMouseClicked="#onListaClicked" VBox.vgrow="ALWAYS">
                      <VBox.margin>
                         <Insets right="10.0" />
                      </VBox.margin>
@@ -81,7 +80,7 @@
       </HBox>
       <HBox alignment="CENTER_LEFT">
          <children>
-            <Label text="Összes igen">
+            <Label fx:id="ossszesIgenLabel" text="Összes igen">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
@@ -89,7 +88,7 @@
                   <Insets right="20.0" />
                </HBox.margin>
             </Label>
-            <Label alignment="CENTER" text="Összes nem">
+            <Label fx:id="osszesNemLabel" alignment="CENTER" text="Összes nem">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
